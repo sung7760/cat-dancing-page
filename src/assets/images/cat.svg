@@ -1,0 +1,50 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cat Head -->
+  <ellipse cx="100" cy="80" rx="40" ry="35" fill="#ff8c42" stroke="#333" stroke-width="2"/>
+
+  <!-- Ears -->
+  <polygon points="70,60 80,40 90,60" fill="#ff8c42" stroke="#333" stroke-width="2"/>
+  <polygon points="110,60 120,40 130,60" fill="#ff8c42" stroke="#333" stroke-width="2"/>
+
+  <!-- Inner ears -->
+  <polygon points="75,55 80,45 85,55" fill="#ff6b6b"/>
+  <polygon points="115,55 120,45 125,55" fill="#ff6b6b"/>
+
+  <!-- Eyes -->
+  <ellipse cx="88" cy="75" rx="8" ry="10" fill="#333"/>
+  <ellipse cx="112" cy="75" rx="8" ry="10" fill="#333"/>
+  <ellipse cx="90" cy="73" rx="3" ry="4" fill="#fff"/>
+  <ellipse cx="114" cy="73" rx="3" ry="4" fill="#fff"/>
+
+  <!-- Nose -->
+  <polygon points="100,85 95,90 105,90" fill="#ff6b6b"/>
+
+  <!-- Mouth -->
+  <path d="M 100 90 Q 95 95 90 92" stroke="#333" stroke-width="2" fill="none"/>
+  <path d="M 100 90 Q 105 95 110 92" stroke="#333" stroke-width="2" fill="none"/>
+
+  <!-- Whiskers -->
+  <line x1="60" y1="80" x2="75" y2="82" stroke="#333" stroke-width="2"/>
+  <line x1="60" y1="85" x2="75" y2="85" stroke="#333" stroke-width="2"/>
+  <line x1="125" y1="82" x2="140" y2="80" stroke="#333" stroke-width="2"/>
+  <line x1="125" y1="85" x2="140" y2="85" stroke="#333" stroke-width="2"/>
+
+  <!-- Body -->
+  <ellipse cx="100" cy="140" rx="35" ry="45" fill="#ff8c42" stroke="#333" stroke-width="2"/>
+
+  <!-- Stripes on body -->
+  <ellipse cx="100" cy="130" rx="25" ry="3" fill="#e67e22"/>
+  <ellipse cx="100" cy="140" rx="25" ry="3" fill="#e67e22"/>
+  <ellipse cx="100" cy="150" rx="25" ry="3" fill="#e67e22"/>
+
+  <!-- Paws -->
+  <ellipse cx="80" cy="180" rx="10" ry="8" fill="#ff8c42" stroke="#333" stroke-width="2"/>
+  <ellipse cx="120" cy="180" rx="10" ry="8" fill="#ff8c42" stroke="#333" stroke-width="2"/>
+
+  <!-- Tail -->
+  <ellipse cx="140" cy="120" rx="8" ry="25" fill="#ff8c42" stroke="#333" stroke-width="2" transform="rotate(30 140 120)"/>
+
+  <!-- Tail stripes -->
+  <ellipse cx="140" cy="115" rx="5" ry="2" fill="#e67e22" transform="rotate(30 140 115)"/>
+  <ellipse cx="140" cy="125" rx="5" ry="2" fill="#e67e22" transform="rotate(30 140 125)"/>
+</svg>
